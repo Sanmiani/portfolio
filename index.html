@@ -332,6 +332,46 @@ header.scrolled{box-shadow:0 7px 25px #0106122e}
 .tools .google{font-weight:640;font-size:clamp(14px,1.1vw,16px);letter-spacing:-.03em}
 .tools .n8n svg{width:1.85em;height:1.5em}
 .tools .ico{width:1.32em;height:1.32em}
+/* Consulting approach */
+.approach{background:linear-gradient(180deg,#fffdf9,#fff);padding-block:clamp(46px,4.3vw,70px) clamp(52px,5vw,80px);border-bottom:1px solid #e2e7ec}
+.approach h2{scroll-margin-top:clamp(48px,5vw,80px);display:flex;align-items:center;justify-content:center;gap:16px;font:750 13px/1.4 "DM Sans",sans-serif;text-transform:uppercase;letter-spacing:.17em;color:var(--copper)}
+.approach h2::before,.approach h2::after{content:"";width:40px;height:1px;background:#c58e51}
+.method-steps{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:0;margin:27px 0 0;gap:5%;text-align:center}
+.method-steps li{position:relative;--delay:0s}
+.method-steps li:nth-child(2){--delay:.48s}
+.method-steps li:nth-child(3){--delay:.96s}
+.method-steps h3{font:760 clamp(29px,2.7vw,40px)/1.14 var(--display);letter-spacing:-.047em}
+.method-steps h3 span{color:var(--copper)}
+.method-steps p{color:var(--muted);max-width:35ch;font-size:clamp(16px,1.21vw,18px);line-height:1.55;text-wrap:pretty;margin:13px auto 0}
+.method-art{display:block;width:112px;height:84px;margin:0 auto 15px;stroke:var(--ink);fill:none;stroke-width:2.7;stroke-linejoin:round;stroke-linecap:round;overflow:visible}
+.method-art .tint{fill:#fcecd2;stroke:none}
+.method-art .paper{fill:white}
+.method-art .loop{transform-origin:56px 42px}
+.method-steps li:not(:last-child)::after{content:"";position:absolute;top:41px;left:calc(50% + 76px);width:calc(116.6667% - 152px);height:2px;background:linear-gradient(90deg,transparent,#dea458 30% 70%,transparent);transform-origin:left}
+.method-steps li:not(:last-child)::before{content:"";position:absolute;left:108.3333%;top:38px;width:8px;height:8px;border-right:2px solid #b27936;border-top:2px solid #b27936;transform:translateX(-50%) rotate(45deg);z-index:1}
+#about .bio strong{font-weight:660;color:#fff}
+@media(prefers-reduced-motion:no-preference){
+ .approach .in .method-art{animation:methodRise .64s cubic-bezier(.17,.78,.22,1) var(--delay) both}
+ .approach .in li::after{animation:methodLink .66s ease-out calc(var(--delay) + .21s) both}
+ .approach .in .lens{animation:methodSearch 1.06s ease-in-out .22s}
+ .approach .in .flow-line{stroke-dasharray:1;animation:methodDraw .68s ease-in-out .86s both}
+ .approach .in .loop{animation:methodTurn 1s cubic-bezier(.21,.64,.28,1) 1.12s}
+}
+@keyframes methodRise{from{opacity:0;transform:translateY(9px) scale(.9)}to{opacity:1;transform:none}}
+@keyframes methodLink{from{opacity:0;transform:scaleX(0)}to{opacity:1;transform:none}}
+@keyframes methodSearch{0%,100%{transform:none}42%{transform:translate(-16px,-8px)}70%{transform:translate(-4px,-9px)}}
+@keyframes methodDraw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes methodTurn{from{transform:rotate(-180deg)}to{transform:none}}
+@media(max-width:760px){
+ .approach{padding-block:40px 46px}
+ .approach h2{font-size:12px}
+ .method-steps{max-width:495px;grid-template-columns:1fr;text-align:left;margin:30px auto 0;gap:27px}
+ .method-steps li{display:grid;grid-template-columns:clamp(58px,17vw,84px) 1fr;align-items:start;gap:clamp(14px,4vw,22px)}
+ .method-art{width:100%;height:auto;margin:0}
+ .method-steps li::before,.method-steps li::after{display:none}
+ .method-steps h3{font-size:clamp(24px,6.6vw,30px)}
+ .method-steps p{margin:7px 0 0;font-size:16px;line-height:1.5;max-width:none}
+}
 section.block{padding-block:clamp(70px,6.6vw,104px)}
 #work{background:#f5f7fb;position:relative;border-top:none}
 .block .eyebrow{margin-bottom:16px}
@@ -968,6 +1008,53 @@ footer.social{padding-right:max(0px,90px - var(--pad))}
   </div>
  </div>
 </div>
+<section class="approach" aria-labelledby="how-i-work">
+ <div class="wrap reveal">
+  <h2 id="how-i-work">How I work</h2>
+  <ol class="method-steps" role="list">
+   <li>
+    <svg viewBox="0 0 112 84" aria-hidden="true" class="method-art">
+     <circle class="tint" cx="48" cy="40" r="32"/>
+     <path class="paper" d="M21 14h47q6 0 6 6v26q0 6-6 6H38L24 63V52h-3q-6 0-6-6V20q0-6 6-6Z"/>
+     <path d="M27 27h30M27 36h18" stroke="#a46a2b"/>
+     <g class="lens">
+      <path d="m81 59 13 13" stroke-width="8"/><path d="m81 59 13 13" stroke="#f0ba71" stroke-width="3"/>
+      <circle class="paper" cx="68" cy="46" r="19"/>
+      <path d="M57 44a11 11 0 0 1 11-9" stroke="#bc782e"/>
+      <circle cx="68" cy="46" r="3" fill="#dc994a" stroke="none"/>
+     </g>
+    </svg>
+    <div><h3>Understand<span>.</span></h3>
+     <p>You walk me through a typical task. Together, we find out where your team loses time.</p></div>
+   </li>
+   <li>
+    <svg viewBox="0 0 112 84" aria-hidden="true" class="method-art">
+     <circle class="tint" cx="56" cy="42" r="32"/>
+     <path d="M20 17h10c21 0 11 25 34 25M20 67h10c21 0 11-25 34-25"/>
+     <path d="M20 42h70" stroke="#99602a"/>
+     <circle cx="15" cy="17" r="5" class="paper"/><circle cx="15" cy="42" r="5" class="paper"/><circle cx="15" cy="67" r="5" class="paper"/>
+     <path d="M20 42h70" class="flow-line" pathLength="1" stroke="#e3a044" stroke-width="4"/>
+     <circle cx="61" cy="42" r="7" fill="#f2c685"/>
+     <path d="m84 32 11 10-11 10" stroke-width="3.5"/>
+    </svg>
+    <div><h3>Simplify<span>.</span></h3>
+     <p>We cut out duplicate work and make it clear who’s responsible at each step.</p></div>
+   </li>
+   <li>
+    <svg viewBox="0 0 112 84" aria-hidden="true" class="method-art">
+     <circle class="tint" cx="63" cy="42" r="32"/>
+     <g class="loop">
+      <path d="M26 37a30 30 0 0 1 55-11m5 21a30 30 0 0 1-55 11"/>
+      <path d="m81 13 1 14-14-1M31 71l-1-14 14 1"/>
+     </g>
+     <path class="bolt" fill="#f3c47d" d="M60 20 41 46h13l-3 18 20-27H57Z"/>
+    </svg>
+    <div><h3>Automate<span>.</span></h3>
+     <p>I automate routine tasks. You decide which steps still need your approval.</p></div>
+   </li>
+  </ol>
+ </div>
+</section>
 
 <section class="white block" id="work">
  <div class="wrap reveal">
@@ -1151,11 +1238,13 @@ footer.social{padding-right:max(0px,90px - var(--pad))}
    <div class="eyebrow">02 &nbsp; / &nbsp; About me</div>
    <h2>Meet <em>Matt.</em></h2>
    <div class="bio">
-    <p>I’m a Senior AI Specialist and Business Consultant based in Canada. When I work with a business owner or a marketing team, I start by asking which part of their day takes longer than it should.</p>
-    <p>Take my LinkedIn posts. I built an AI assistant that checks my recent drafts, finds a fresh angle, and emails me a post to review. I decide what goes live. <em>If my name is on it, I want to stand behind every word.</em></p>
-    <p>At Sanmiano Design, I built an expense tracker for Sumbee Kitchen. I tested it with the owner and made sure staff could record expenses even when the internet was down.</p>
-    <p>I also love teaching. In my free six-week AI class, we built a booking website together. Then we took out our phones and booked appointments to see how it felt to be a customer.</p>
-    <p>I started Strong After 35 so African men could talk openly about health, technology, and friendship. In May 2026, we packed our bags and headed to Punta Cana for our first group trip.</p>
+    <p>I’m Matt Okewusi, a <strong>Senior AI Specialist and Business Consultant</strong> based in Canada. I help businesses find out what’s slowing them down and decide what’s worth automating.</p>
+    <p>I often ask, <em>“Can you walk me through the last time you did this?”</em> That’s when we start to spot steps people repeat out of habit.</p>
+    <p><em>Understand. Simplify. Automate.</em> I use Claude and ChatGPT to map out how your team works, then Claude Code and Codex to build and test tools with you.</p>
+    <p>At Sanmiano Design, I worked with Sumbee Kitchen’s owner on an expense tracker staff can use offline.</p>
+    <p>My LinkedIn assistant emails me a draft. I decide what goes live. <em>If my name is on it, I want to stand behind every word.</em></p>
+    <p>I love teaching, too. In my free six-week AI class, we built a booking site and tried it on our phones as customers.</p>
+    <p>I started Strong After 35 so African men could talk openly about health, technology, and friendship. In May 2026, we took our first group trip to Punta Cana.</p>
    </div>
    <div class="quick"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#pin"/></svg> Canada <a href="https://linkedin.com/in/mattokewusi" target="_blank" rel="noopener">LinkedIn <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#ne"/></svg></a></div>
   </div>
