@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Matt Okewusi — Senior AI Specialist · Sanmiano Design</title>
-<meta name="description" content="Explore AI agents, marketing automation, and business applications by Matt Okewusi, a Senior AI Specialist based in Canada.">
+<title>Matt Okewusi — Senior AI Specialist &amp; Business Consultant · Sanmiano Design</title>
+<meta name="description" content="Matt Okewusi is a Senior AI Specialist and Business Consultant based in Canada. Explore his work in business consulting, AI strategy, and automation.">
 <link rel="canonical" href="https://matt-sanmiano-portfolio.netlify.app/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Matt Okewusi">
-<meta property="og:title" content="Matt Okewusi — Senior AI Specialist · Sanmiano Design">
-<meta property="og:description" content="Explore AI agents, marketing automation, and business applications by Matt Okewusi, a Senior AI Specialist based in Canada.">
+<meta property="og:title" content="Matt Okewusi — Senior AI Specialist &amp; Business Consultant · Sanmiano Design">
+<meta property="og:description" content="Matt Okewusi is a Senior AI Specialist and Business Consultant based in Canada. Explore his work in business consulting, AI strategy, and automation.">
 <meta property="og:url" content="https://matt-sanmiano-portfolio.netlify.app/">
 <meta property="og:image" content="https://matt-sanmiano-portfolio.netlify.app/images/Sanmiano-2026.jpg">
 <meta property="og:image:alt" content="Matt Okewusi">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Matt Okewusi — Senior AI Specialist · Sanmiano Design">
-<meta name="twitter:description" content="Explore AI agents, marketing automation, and business applications by Matt Okewusi, a Senior AI Specialist based in Canada.">
+<meta name="twitter:title" content="Matt Okewusi — Senior AI Specialist &amp; Business Consultant · Sanmiano Design">
+<meta name="twitter:description" content="Matt Okewusi is a Senior AI Specialist and Business Consultant based in Canada. Explore his work in business consulting, AI strategy, and automation.">
 <meta name="twitter:image" content="https://matt-sanmiano-portfolio.netlify.app/images/Sanmiano-2026.jpg">
 <meta name="referrer" content="no-referrer">
 <link rel="icon" href="data:,">
@@ -280,12 +280,13 @@ header.scrolled{box-shadow:0 7px 25px #0106122e}
 .intro{position:relative;z-index:3;min-width:0;container-type:inline-size;padding-block:clamp(58px,5.15vw,82px) clamp(60px,5vw,78px)}
 .intro .eyebrow,#contact .eyebrow{color:#f0c586;margin-bottom:22px}
 #contact .eyebrow{font-size:clamp(11px,.87vw,13px);letter-spacing:.16em}
-.hero .intro .eyebrow{font-size:clamp(16px,3.58cqi,24px);gap:.64em;font-weight:760;line-height:1.25;letter-spacing:.048em}
-.intro .eyebrow span{white-space:nowrap}
-.intro .eyebrow i{width:.32em;height:.32em;flex:none}
+.hero .intro .eyebrow{flex-direction:column;align-items:flex-start;font-size:clamp(16px,3.75cqi,25px);gap:.3em;font-weight:760;line-height:1.24;letter-spacing:.027em}
+.intro .role-line{display:flex;align-items:center;gap:.5em;flex-wrap:wrap}
+.intro .role-line i{width:.29em;height:.29em;flex:none}
 @container (max-width:460px){
- .hero .intro .eyebrow{flex-direction:column;align-items:flex-start;gap:.15em;font-size:clamp(16px,5.35cqi,21px);letter-spacing:.053em}
- .intro .eyebrow i{display:none}
+ .hero .intro .eyebrow{font-size:clamp(18px,5.65cqi,23px);line-height:1.18;gap:.34em}
+ .intro .role-line{flex-direction:column;align-items:flex-start;gap:inherit}
+ .intro .role-line i{display:none}
 }
 .intro .eyebrow::before{content:none}
 .intro h1{color:#fbfcff;font:775 min(14.15cqi,92px)/1.075 var(--display);letter-spacing:-.057em;word-spacing:0}
@@ -727,7 +728,8 @@ footer.social{padding-right:max(0px,90px - var(--pad))}
 @media print{.flight{display:none}}
 
 /* Shared cover typography keeps the featured selectors and the gallery in step. */
-#work .worktabs{grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.15vw,16px)}
+#work .worktabs{grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(10px,1.15vw,16px);scroll-margin-top:28px}
+#work .workpanel,.tabline{scroll-margin-top:20px}
 #work .worktabs button{
  display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;
  padding:0;gap:0;min-width:0;min-height:0;border-radius:14px;
@@ -739,6 +741,7 @@ footer.social{padding-right:max(0px,90px - var(--pad))}
  content:"";position:absolute;inset:0;z-index:-2;
  background-image:var(--art,none);background-position:50% 50%;background-size:cover;transform-origin:74% 50%;
 }
+#tconsulting .cover{--ink2:#edbaff;--shade:17 3 20;--fade:57%;--art:url("images/covers/consulting.webp")}
 #tlinkedin .cover{--ink2:#79c7ff;--shade:2 12 28;--fade:62%;--art:url("images/covers/linkedin.webp")}
 #tinvoice .cover{--ink2:#ffcb7e;--shade:30 13 3;--fade:57%;--art:url("images/covers/invoice.webp")}
 #tfeedback .cover{--ink2:#86ead3;--shade:2 25 23;--fade:56%;--art:url("images/covers/feedback.webp")}
@@ -768,6 +771,21 @@ footer.social{padding-right:max(0px,90px - var(--pad))}
 #work .worktabs button[aria-selected=true] small .ico{background:var(--metalgold);transform:rotate(90deg);color:#101e33}
 #work .worktabs button[aria-selected=true]::after{display:none}
 #work .worktabs button:focus-visible{outline:3px solid #176bb4;outline-offset:6px}
+#consulting h3{text-wrap:balance}
+.followup{gap:20px;min-width:0}
+.feedback-example{padding:20px;border-radius:11px;background:#fbfcfe;color:#102038}
+.feedback-example>span,.followup label{font-size:11px;font-weight:750;letter-spacing:.1em;text-transform:uppercase;color:#655035}
+.feedback-example blockquote{margin:8px 0 16px;font:665 clamp(18px,1.55vw,23px)/1.36 var(--display);letter-spacing:-.025em}
+.feedback-topics{display:flex;flex-wrap:wrap;gap:7px}
+.feedback-topics span{font-size:12px;font-weight:660;color:#145347;background:#def4ed;padding:5px 9px;border-radius:6px}
+.feedback-topics span+span{color:#803f10;background:#ffeed7}
+.followup label{display:block;color:#ffe2b2;margin-bottom:8px}
+.followup textarea{width:100%;display:block;resize:vertical;min-height:108px;padding:12px 14px;font:inherit;font-size:16px;line-height:1.4;background:#f7fafc;color:#162a46;border-radius:8px;border:1px solid #b4c6d3}
+.followup .follow-actions{flex-wrap:wrap;gap:12px}
+#case-stage{color:#f6d095;font-size:14px;font-weight:650}
+#case-stage::before{content:"";width:8px;height:8px;background:currentColor;border-radius:50%}
+#case-stage.resolved{color:#8ee4c1}
+.followup .note{margin:0;border-top:1px solid #fff2;padding-top:14px;font-size:13px}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){
  #work .worktabs .cover::after,.gallery-fan{transition:transform .78s cubic-bezier(.22,.67,.25,1)}
  #work .worktabs button:is(:hover,:focus-visible) .cover::after{transform:scale(1.045)}
@@ -776,6 +794,12 @@ footer.social{padding-right:max(0px,90px - var(--pad))}
 @media(max-width:960px){
  #work .worktabs{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
  #work .worktabs small{font-size:13px}
+ #work #tmore{grid-column:1/-1;flex-direction:row;align-items:stretch}
+ #work #tmore .cover{width:48%;border-radius:14px 0 0 14px;aspect-ratio:auto;min-height:68px}
+ #work #tmore .cover-title{font-size:clamp(13px,6.6cqi,20px)}
+ #work #tmore .cover-title span{display:inline}
+ #work #tmore .gallery-fan{height:68%;top:16%;width:clamp(25px,9.5cqi,38px);right:9%}
+ #work #tmore small{padding-inline:4%}
 }
 @media(max-width:560px){
  #work .worktabs{gap:12px}
@@ -787,6 +811,15 @@ footer.social{padding-right:max(0px,90px - var(--pad))}
  #work .worktabs small .ico{width:18px;height:18px;padding:2px}
  #work .worktabs button[aria-selected=true]{box-shadow:0 0 0 2px #f5f7fb,0 0 0 3.5px #b87c36}
  .gallery-fan{width:26%;height:60%;top:19%}
+ #work #tmore .cover{min-height:58px}
+ #work #tmore .cover-title span{display:block}
+ #work #tmore .gallery-fan{width:24px;right:12%}
+ .followup{gap:15px}
+ .feedback-example{padding:14px}
+ .feedback-topics span{font-size:11px;padding:5px 7px}
+ .followup textarea{min-height:158px}
+ .followup #case-action{padding:0 12px}
+ #case-stage{font-size:13px}
 }
 @media(max-width:370px){
  #work .worktabs small{font-size:11px}
@@ -862,9 +895,9 @@ footer.social{padding-right:max(0px,90px - var(--pad))}
  <div class="artboard">
   <div class="wrap hero">
    <div class="intro">
-    <div class="eyebrow"><span>Senior AI Specialist</span> <i aria-hidden="true"></i> <span>Automation &amp; Strategy</span></div>
-    <h1 aria-label="Applied AI for marketing and operations."><span>Applied AI for</span><em aria-hidden="true"><span id="changing">marketing.</span></em></h1>
-    <p class="lede">I’ve built an AI adoption advisor for business owners and a feedback system serving 13 departments. I use Claude and ChatGPT to analyse workflows, then develop and test AI agents and applications with Claude Code and Codex.</p>
+    <div class="eyebrow"><span class="role-line"><span>Senior AI Specialist</span> <i aria-hidden="true"></i> <span>Automation &amp; Strategy</span></span> <span>Business Consultant</span></div>
+    <h1 aria-label="Applied AI for marketing, operations, and consulting."><span>Applied AI for</span><em aria-hidden="true"><span id="changing">marketing.</span></em></h1>
+    <p class="lede">I advise businesses on AI adoption. My work includes an AI planning tool for business owners and a feedback system serving 13 departments. I use Claude and ChatGPT to analyse workflows, then build and test AI agents and apps with Claude Code and Codex.</p>
     <div class="actions"><a class="btn" href="#work">Explore my work <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#arrow"/></svg></a><button class="btn ghost" data-cv><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#sheet"/></svg> View my résumé</button></div>
     <div class="availability">
      <a href="#contact" class="status">Open to consulting</a><span class="divide"></span>
@@ -1003,7 +1036,11 @@ footer.social{padding-right:max(0px,90px - var(--pad))}
    </div>
   </div>
   <div class="worktabs" role="tablist" aria-label="Selected projects">
-   <button role="tab" aria-selected="true" id="tlinkedin" aria-controls="linkedin">
+   <button role="tab" aria-selected="true" id="tconsulting" aria-controls="consulting">
+    <span class="cover"><span class="cover-title">Business <span>consulting</span></span></span>
+    <small>Sumbee Kitchen <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#arrow"/></svg></small>
+   </button>
+   <button role="tab" aria-selected="false" id="tlinkedin" aria-controls="linkedin">
     <span class="cover"><span class="cover-title">LinkedIn <span>agent</span></span></span>
     <small>AI-assisted drafting <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#arrow"/></svg></small>
    </button>
@@ -1020,7 +1057,32 @@ footer.social{padding-right:max(0px,90px - var(--pad))}
     <small>Explore ten more builds <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#arrow"/></svg></small>
    </button>
   </div>
-  <div role="tabpanel" id="linkedin" aria-labelledby="tlinkedin" class="workpanel case">
+  <div role="tabpanel" id="consulting" aria-labelledby="tconsulting" class="workpanel case">
+   <div class="casecopy"><div class="tags"><span>Sumbee Kitchen</span><span>Customer feedback pilot</span></div>
+    <h3>Who follows up on <em>customer feedback?</em></h3>
+    <dl><dt>The challenge</dt><dd>A customer can love the food and still have a problem with delivery. Sumbee Kitchen needed a way to spot concerns in positive comments and follow up.</dd>
+     <dt>My advice</dt><dd>I recommended a QR code and an email link so customers could give feedback without an account. The system could draft a reply, and the owner would decide what to send.</dd>
+     <dt>What I tested</dt><dd>I built a pilot and tested it with a sample comment. It flagged the late delivery separately from the praise. The owner could edit the reply and mark the case resolved.</dd></dl>
+   </div>
+   <div class="device followup" role="group" aria-label="Try the customer feedback pilot with a sample case">
+    <div class="row"><span><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#quote"/></svg> Customer feedback</span><small>Demo</small></div>
+    <div class="feedback-example">
+     <span>Sample comment</span>
+     <blockquote>“The food was delicious, but my order arrived late.”</blockquote>
+     <div class="feedback-topics"><span>Food quality · Praise</span><span>Delivery · Concern</span></div>
+    </div>
+    <div id="reply-preview" hidden>
+     <label for="sample-reply">Edit the suggested reply</label>
+     <textarea id="sample-reply" rows="4" maxlength="380" autocomplete="off">Thank you for letting us know. I’m glad you enjoyed the food, and I’m sorry your order arrived late. I’ll check what happened with the delivery team.</textarea>
+    </div>
+    <div class="row follow-actions">
+     <span role="status" id="case-stage">Owner review</span>
+     <button type="button" class="btn" id="case-action" aria-controls="reply-preview">Review reply</button>
+    </div>
+    <p class="note">This demo uses sample feedback. Nothing is sent or saved.</p>
+   </div>
+  </div>
+  <div role="tabpanel" id="linkedin" aria-labelledby="tlinkedin" class="workpanel case" hidden>
    <div class="casecopy"><div class="tags"><span>Personal project</span><span>Claude</span><span>FLUX</span></div>
     <h3>AI drafts the post.<br><em>I decide what goes live.</em></h3>
     <dl><dt>The problem</dt><dd>I wanted a steady LinkedIn writing routine without repeating the same topics.</dd>
@@ -1089,7 +1151,7 @@ footer.social{padding-right:max(0px,90px - var(--pad))}
    <div class="eyebrow">02 &nbsp; / &nbsp; About me</div>
    <h2>Meet <em>Matt.</em></h2>
    <div class="bio">
-    <p>I’m a Senior AI Specialist based in Canada. I work with marketing teams and business owners to figure out where AI can save them time and which decisions they want to make themselves.</p>
+    <p>I’m a Senior AI Specialist and Business Consultant based in Canada. When I work with a business owner or a marketing team, I start by asking which part of their day takes longer than it should.</p>
     <p>Take my LinkedIn posts. I built an AI assistant that checks my recent drafts, finds a fresh angle, and emails me a post to review. I decide what goes live. <em>If my name is on it, I want to stand behind every word.</em></p>
     <p>At Sanmiano Design, I built an expense tracker for Sumbee Kitchen. I tested it with the owner and made sure staff could record expenses even when the internet was down.</p>
     <p>I also love teaching. In my free six-week AI class, we built a booking website together. Then we took out our phones and booked appointments to see how it felt to be a customer.</p>
@@ -1127,7 +1189,7 @@ footer.social{padding-right:max(0px,90px - var(--pad))}
     </article>
    </div>
    <div role="tabpanel" id="experience" aria-labelledby="texp" hidden>
-    <details class="job" open><summary><span><strong>Sanmiano Design</strong><small>Business applications &amp; automation</small></span><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#chev"/></svg></summary><p>I built mobile invoicing tools for Metheq Cuisine and Sumbee Kitchen. In August 2026, I delivered the paid Metheq Cuisine project. I also developed an offline expense tracker for Sumbee.</p></details>
+    <details class="job" open><summary><span><strong>Sanmiano Design</strong><small>Business consulting, applications, and automation</small></span><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#chev"/></svg></summary><p>I helped Sumbee Kitchen plan how to collect customer feedback and follow up on concerns. I also built an offline expense tracker for Sumbee and mobile invoicing tools for both Sumbee Kitchen and Metheq Cuisine. I delivered the paid Metheq Cuisine project in August 2026.</p></details>
     <details class="job"><summary><span><strong>Sumbee Kitchen</strong><small>Data analyst</small></span><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#chev"/></svg></summary><p>My work connects day-to-day business records with reporting. I built tools to capture receipt details, look up expenses, and track invoice payments.</p></details>
     <details class="job"><summary><span><strong>Strong After 35</strong><small>Founder</small></span><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#chev"/></svg></summary><p>I publish content for African men aged 35 and older across Instagram, LinkedIn, and Facebook. I also organized our first group trip to Punta Cana in May 2026.</p></details>
    </div>
@@ -1170,13 +1232,13 @@ footer.social{padding-right:max(0px,90px - var(--pad))}
  <div class="wrap">
  <div class="eyebrow">04 &nbsp; / &nbsp; Let’s connect</div>
  <h2>What takes up <em>your time?</em></h2>
- <p class="prompt">Tell me about a task your team repeats every week. I’m open to AI consulting, custom app projects, speaking, and community partnerships.</p>
+ <p class="prompt">Tell me about a challenge your team is facing. I’m available for business consulting, AI strategy, custom app projects, speaking, and community partnerships.</p>
  <div class="contactgrid">
   <a class="contactitem linked" href="https://linkedin.com/in/mattokewusi" target="_blank" rel="noopener"><span class="tile"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#lin"/></svg></span><span><b>LinkedIn</b><small>Connect with Matt</small></span><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#ne"/></svg></a>
   <div class="contactitem"><span class="tile"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#mail"/></svg></span><span><b>Email</b><a class="email" href="mailto:mattsanmiano@gmail.com"><small>mattsanmiano@gmail.com</small></a></span><button class="copy" title="Copy email" aria-label="Copy email" data-copy><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#copy"/></svg></button></div>
   <button class="contactitem" data-cv><span class="tile"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#sheet"/></svg></span><span><b>Résumé</b><small>View or download PDF</small></span><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#arrow"/></svg></button>
  </div>
-  <footer class="social"><span class="display"><em>Matt Okewusi</em></span><span>Senior AI Specialist &nbsp; / &nbsp; Canada &nbsp; / &nbsp; 2026</span><span>Built with Sanmiano Career Portfolio Builder</span></footer>
+  <footer class="social"><span class="display"><em>Matt Okewusi</em></span><span>Senior AI Specialist &amp; Business Consultant &nbsp; / &nbsp; Canada &nbsp; / &nbsp; 2026</span><span>Built with Sanmiano Career Portfolio Builder</span></footer>
  </div>
 </section>
 </main>
@@ -1188,7 +1250,8 @@ footer.social{padding-right:max(0px,90px - var(--pad))}
   <div class="row"><a class="btn" id="getpdf" href="docs/Matt-Okewusi-Resume.pdf" download="Matt-Okewusi-Resume.pdf"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#dl"/></svg> Download PDF</a><button class="btn dark" id="closecv" autofocus><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#close"/></svg> Close</button></div>
  </div>
  <figure class="sheet"><img width="1224" height="1584" alt="Résumé page one, experience and AI work" src="images/resume/experience.png"><figcaption class="sr">Matt Okewusi
-AI specialist   /   Implementation &amp; automation
+Senior AI Specialist &amp; Business Consultant
+Automation &amp; Strategy
 Canada
 mattsanmiano@gmail.com
 linkedin.com/in/mattokewusi
@@ -1226,7 +1289,7 @@ Organized the first group trip to Punta Cana in May 2026, bringing members toget
 FOCUS AREAS
 AI adoption   /   Workflow automation   /   Product development   /   Data analysis   /   Marketing strategy
 Matt Okewusi
-AI implementation &amp; automation
+Senior AI Specialist &amp; Business Consultant
 01  /  02
 </figcaption></figure>
  <figure class="sheet"><img width="1224" height="1584" alt="Résumé page two, projects, education and professional training" src="images/resume/education.png"><figcaption class="sr">Matt Okewusi
@@ -1277,7 +1340,7 @@ Topron Consulting Inc.
 February 8, 2020
 IIBA Endorsed Education Provider
 Matt Okewusi
-AI implementation &amp; automation
+Senior AI Specialist &amp; Business Consultant
 02  /  02
 </figcaption></figure>
  <div class="dialogend"><a class="viewlink" href="https://linkedin.com/in/mattokewusi" target="_blank" rel="noopener">Full profile on LinkedIn <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#ne"/></svg></a><button class="viewlink" data-copy>Copy email <svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><use href="#copy"/></svg></button></div>
@@ -1451,7 +1514,7 @@ function onScroll(){
  anchors.forEach(a=>a.hash==='#'+(active?.id||'home')?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'));
 }
 window.addEventListener('scroll',onScroll,{passive:true});window.addEventListener('resize',()=>{onScroll();if(!menu.getClientRects().length)setMenu(false)});onScroll();
-const HOLD=6800,endings=['marketing.','operations.'];
+const HOLD=6800,endings=['marketing.','operations.','consulting.'];
 const phrase=$('#changing');let typeTimer,index=0;
 function animateTitle(){
  clearTimeout(typeTimer);index=0;phrase.textContent=endings[0];phrase.classList.remove('out');
@@ -1496,25 +1559,17 @@ all('[role=tablist]').forEach(list=>{
    if(byClick&&innerWidth<=690){document.getElementById(tab.getAttribute('aria-controls')).scrollIntoView({block:'start',behavior:motion.matches?'instant':'smooth'})}
   }onScroll();
  };
- if(isWork){
-  const showGallery=()=>{
-   if(!['#more','#projects'].includes(location.hash))return;
-   activate($('#tmore'));
-   $('#more').scrollIntoView({block:'start',behavior:'instant'});
-  };
-  showGallery();
-  window.addEventListener('hashchange',showGallery);
- }else{
-  const showBackground=()=>{
-   const target=location.hash==='#training'?'course':location.hash.slice(1);
-   const tab=tabs.find(t=>t.getAttribute('aria-controls')===target);
-   if(!tab)return;
-   activate(tab);
-   list.scrollIntoView({block:'start',behavior:'instant'});
-  };
-  showBackground();
-  window.addEventListener('hashchange',showBackground);
- }
+ const showLinkedPanel=()=>{
+  const hash=location.hash.slice(1);
+  const target=hash==='projects'?'more':hash==='training'?'course':hash;
+  const tab=tabs.find(t=>t.getAttribute('aria-controls')===target);
+  if(!tab)return;
+  activate(tab);
+  const dest=isWork&&target!=='consulting'?document.getElementById(target):list;
+  dest.scrollIntoView({block:'start',behavior:'instant'});
+ };
+ showLinkedPanel();
+ window.addEventListener('hashchange',showLinkedPanel);
  tabs.forEach((t,i)=>{
   t.tabIndex=t.getAttribute('aria-selected')==='true'?0:-1;
   t.addEventListener('click',()=>activate(t,true));
@@ -1523,6 +1578,21 @@ all('[role=tablist]').forEach(list=>{
    if(!(e.key in jumps))return;e.preventDefault();const n=tabs[jumps[e.key]];activate(n);n.focus()
   });
  });
+});
+const caseAction=$('#case-action'),caseStage=$('#case-stage'),replyPreview=$('#reply-preview'),sampleReply=$('#sample-reply');
+let reviewStep=0;
+caseAction.addEventListener('click',()=>{
+ reviewStep=(reviewStep+1)%3;
+ const editing=reviewStep===1;
+ replyPreview.hidden=!editing;
+ caseStage.textContent=['Owner review','Draft reply','Resolved'][reviewStep];
+ caseStage.classList.toggle('resolved',reviewStep===2);
+ caseAction.textContent=['Review reply','Mark resolved','Try again'][reviewStep];
+ if(editing)sampleReply.focus({preventScroll:true});
+ else sampleReply.value=sampleReply.defaultValue;
+ if(caseAction.getBoundingClientRect().bottom>innerHeight||caseAction.getBoundingClientRect().top<head.offsetHeight){
+  caseAction.scrollIntoView({block:'center',behavior:motion.matches?'instant':'smooth'});
+ }
 });
 let qty=3;
 function change(n){qty=Math.min(99,Math.max(1,qty+n));$('#qty').textContent=qty;$('#subtotal').textContent='$'+(qty*25).toFixed(2)+' CAD';$('#minus').disabled=qty===1;$('#plus').disabled=qty===99}
